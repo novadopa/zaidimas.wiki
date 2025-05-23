@@ -77,7 +77,7 @@ td
 
 Funkcijos   demonstravimas | Hipotezė | Rezultatas
 -- | -- | --
-![image](https://github.com/user-attachments/assets/4a0850c5-9e08-495d-87de-2f679f827c8d)|"Play" mygtukas turi atidaryti lygio pasirinkimo langą|![image](https://github.com/user-attachments/assets/9b0a9f05-e3b2-44a8-aa24-3db2ce154e7f)
+![image](https://github.com/user-attachments/assets/af10293e-db2a-4b32-9c9d-18c1ffd2e4af)|"Play" mygtukas turi atidaryti lygio pasirinkimo langą|![image](https://github.com/user-attachments/assets/9b0a9f05-e3b2-44a8-aa24-3db2ce154e7f)
 ![image](https://github.com/user-attachments/assets/9895cf77-cbb0-4d7c-95c0-dcd20908449e)|"Options" mygtukas turi atidaryti nustatymų langą|![image](https://github.com/user-attachments/assets/7dea830b-a60c-4c9e-b9be-a02d6f59ce36)
 ![image](https://github.com/user-attachments/assets/62dfdc05-e303-4e45-b92a-9caabcb28627)|"Characters" mygtukas turi   atidaryti personažo pasirinkimo langą|![image](https://github.com/user-attachments/assets/c49b954a-5c38-4645-b556-3df02e8b8aac)
 ![image](https://github.com/user-attachments/assets/dd57d2de-0774-4c30-8360-16da0f6b22d7) | Pauzės meniu mygtukas "Home" turi grąžinti vartotoją į pagrindinio menių langą |![image](https://github.com/user-attachments/assets/4f0c636d-e391-4a02-867a-c44273345657)
