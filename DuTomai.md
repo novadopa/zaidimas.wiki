@@ -17,7 +17,7 @@ xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
-<head>
+
 
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
@@ -68,7 +68,7 @@ td
 	mso-rotate:0;}
 -->
 </style>
-</head>
+
 
 <body link="#467886" vlink="#96607D">
 
