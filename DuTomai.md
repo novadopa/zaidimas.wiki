@@ -76,7 +76,7 @@ td
 
 Funkcijos   demonstravimas | Hipotezė | Rezultatas
 -- | -- | --
-![image](https://github.com/user-attachments/assets/7ac86214-7101-47ad-9238-6b556d4027c8)| "Play" mygtukas turi atidaryti lygio pasirinkimo langą | ![image](https://github.com/user-attachments/assets/42d92fde-7c9f-401f-8a3a-d96c2a71d2f9) 
+![image](https://github.com/user-attachments/assets/12392944-4830-4db5-a92c-a3419eca9766)| "Play" mygtukas turi atidaryti lygio pasirinkimo langą | ![image](https://github.com/user-attachments/assets/42d92fde-7c9f-401f-8a3a-d96c2a71d2f9) 
 | 
  
  
