@@ -12,13 +12,14 @@ DuTomai – tai 2D šaudyklė su vaizdu iš viršaus, skirta vienam žaidėjui. 
 
 # Testavimas ir rezultatai
 
+
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
 xmlns="http://www.w3.org/TR/REC-html40">
 
-
 <head>
+
 <meta name=ProgId content=Excel.Sheet>
 <meta name=Generator content="Microsoft Excel 15">
 <link id=Main-File rel=Main-File
@@ -31,7 +32,7 @@ v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 x\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
-
+</style>
 <![endif]-->
 <style>
 <!--table
@@ -67,18 +68,17 @@ td
 	white-space:nowrap;
 	mso-rotate:0;}
 -->
-
+</style>
 </head>
-
 
 <body link="#467886" vlink="#96607D">
 
 
 Funkcijos   demonstravimas | Hipotezė | Rezultatas
 -- | -- | --
-   
-![image](https://github.com/user-attachments/assets/d49ff495-bd2f-4889-9091-af6ddfc36f3b)| "Play" mygtukas turi atidaryti lygio pasirinkimo langą | ![image](https://github.com/user-attachments/assets/c41806d5-48c5-4996-a9b2-2ffebcf9145f)
-    
+![image](https://github.com/user-attachments/assets/7ac86214-7101-47ad-9238-6b556d4027c8)| "Play" mygtukas turi atidaryti lygio pasirinkimo langą | ![image](https://github.com/user-attachments/assets/42d92fde-7c9f-401f-8a3a-d96c2a71d2f9) 
+| 
+ 
  
  
 
@@ -87,5 +87,6 @@ Funkcijos   demonstravimas | Hipotezė | Rezultatas
 </body>
 
 </html>
+
 
 
