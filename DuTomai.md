@@ -31,7 +31,7 @@ v\:* {behavior:url(#default#VML);}
 o\:* {behavior:url(#default#VML);}
 x\:* {behavior:url(#default#VML);}
 .shape {behavior:url(#default#VML);}
-</style>
+
 <![endif]-->
 <style>
 <!--table
@@ -67,7 +67,7 @@ td
 	white-space:nowrap;
 	mso-rotate:0;}
 -->
-</style>
+
 </head>
 
 
