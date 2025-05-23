@@ -80,6 +80,9 @@ Funkcijos   demonstravimas | Hipotezė | Rezultatas
 ![image](https://github.com/user-attachments/assets/02d5e862-36ba-4de6-ba5d-08c5f25b1617)| "Play" mygtukas turi atidaryti lygio pasirinkimo langą | ![image](https://github.com/user-attachments/assets/5bd7a9d6-a477-4477-9c9e-7e192754ba7c)
 ![image](https://github.com/user-attachments/assets/cec42b51-f976-4de5-a0e3-eff72f11158c) | "Options" mygtukas turi atidaryti nustatymų langą |![image](https://github.com/user-attachments/assets/df79e04d-59cf-4a96-8c8a-7420b14fb6e1)
 ![image](https://github.com/user-attachments/assets/bc489143-ddb5-4458-b708-2a77a814ffaa)| "Characters" mygtukas turi   atidaryti personažo pasirinkimo langą | ![image](https://github.com/user-attachments/assets/87e550b4-d7b9-49c1-96ed-d997adb5e693)
+![image](https://github.com/user-attachments/assets/dd57d2de-0774-4c30-8360-16da0f6b22d7) | Pauzės meniu mygtukas "Home" turi grąžinti vartotoją į pagrindinio menių langą |![image](https://github.com/user-attachments/assets/4f0c636d-e391-4a02-867a-c44273345657)
+ 
+
 
 
 
