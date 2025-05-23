@@ -92,6 +92,7 @@ Funkcijos   demonstravimas | Hipotezė | Rezultatas
 </body>
 
 </html>
+
 # Naudotojo dokumentacija
 Naudotojas, įjungęs žaidimą, iškart patenka į pagrindinį meniu, kuriame gali pasirinkti šiuos langus: „Play“, „Options“, „Characters“, „Upgrades“ arba išeiti iš žaidimo paspausdamas mygtuką „Quit“. Paspaudęs „Play“, naudotojas patenka į lygio pasirinkimo langą, kuriame gali pasirinkti norimą lygį.
 
