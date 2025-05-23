@@ -84,6 +84,7 @@ Funkcijos   demonstravimas | Hipotezė | Rezultatas
 ![image](https://github.com/user-attachments/assets/4a54f56f-a7cb-4438-87f6-fa9a088e3d75)|Pauzės meniu mygtukas "Home" turi išjungti pauzės meniu ir leisti tęsti žaidimą|![image](https://github.com/user-attachments/assets/5e33bd53-b54c-4e06-bfcb-86fd8a8cf485) Išjungiama pauzės meniu ir tęsiamas žaidimas
 ![image](https://github.com/user-attachments/assets/b9f5f917-429e-4f98-99e1-d534b69c9d74)|Pauzės meniu mygtukas "Restart" turi išjungti pauzės meniu ir paleisti lygį iš naujo|![image](https://github.com/user-attachments/assets/828f9ec5-6f7f-44b5-84d9-b0df47c21591) Pauzės meniu išjungtas ir paleistas lygis iš naujo
 ![image](https://github.com/user-attachments/assets/99c5e795-6018-4fcc-9ce9-bdf8ac7a53f2)|Gyvybių rodiklis turi mažėti gavus žalą nuo priešų|![image](https://github.com/user-attachments/assets/9326f354-0f32-4a22-b895-8cd365016d4c) Gyvybių rodiklis veikia korektiškai
+![image](https://github.com/user-attachments/assets/f0239425-b919-40f4-a47f-9cce6aa17fe4)|Priešo gyvybių rodiklis turi mažėti gavus žalą nuo žaidėjo|![image](https://github.com/user-attachments/assets/ab5a9ee5-96b6-47e3-90ee-23cf37042402) Priešo gyvbių rodiklis veikia korektiškai
 
 
 
