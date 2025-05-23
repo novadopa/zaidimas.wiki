@@ -11,3 +11,4 @@ DuTomai – tai 2D šaudyklė su vaizdu iš viršaus, skirta vienam žaidėjui. 
 Žaidimas kurtas naudojant atvirojo kodo žaidimų kūrimo variklį "Unity". Projekto valdymui bei komandos darbui naudota "Jira", bendravimui "Discord" ir "Messenger" platformas.
 
 # Testavimas ir rezultatai
+![image](https://github.com/user-attachments/assets/c6c7a1d0-57fa-47e5-87e6-160378be1c18)
