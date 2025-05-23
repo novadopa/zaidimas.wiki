@@ -75,7 +75,7 @@ td
 
 Funkcijos   demonstravimas | Hipotezė | Rezultatas
 -- | -- | --
-  |   | "Play" mygtukas turi atidaryti lygio pasirinkimo langą |   |  
+   | "Play" mygtukas turi atidaryti lygio pasirinkimo langą |     
  
  
 
