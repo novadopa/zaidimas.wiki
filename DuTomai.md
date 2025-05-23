@@ -80,7 +80,14 @@ Funkcijos   demonstravimas | Hipotezė | Rezultatas
 ![image](https://github.com/user-attachments/assets/af10293e-db2a-4b32-9c9d-18c1ffd2e4af)|"Play" mygtukas turi atidaryti lygio pasirinkimo langą|![image](https://github.com/user-attachments/assets/9b0a9f05-e3b2-44a8-aa24-3db2ce154e7f)
 ![image](https://github.com/user-attachments/assets/9895cf77-cbb0-4d7c-95c0-dcd20908449e)|"Options" mygtukas turi atidaryti nustatymų langą|![image](https://github.com/user-attachments/assets/7dea830b-a60c-4c9e-b9be-a02d6f59ce36)
 ![image](https://github.com/user-attachments/assets/62dfdc05-e303-4e45-b92a-9caabcb28627)|"Characters" mygtukas turi   atidaryti personažo pasirinkimo langą|![image](https://github.com/user-attachments/assets/c49b954a-5c38-4645-b556-3df02e8b8aac)
-![image](https://github.com/user-attachments/assets/dd57d2de-0774-4c30-8360-16da0f6b22d7) | Pauzės meniu mygtukas "Home" turi grąžinti vartotoją į pagrindinio menių langą |![image](https://github.com/user-attachments/assets/4f0c636d-e391-4a02-867a-c44273345657)
+![image](https://github.com/user-attachments/assets/dd57d2de-0774-4c30-8360-16da0f6b22d7)|Pauzės meniu mygtukas "Home" turi grąžinti vartotoją į pagrindinio menių langą|![image](https://github.com/user-attachments/assets/4f0c636d-e391-4a02-867a-c44273345657)
+![image](https://github.com/user-attachments/assets/4a54f56f-a7cb-4438-87f6-fa9a088e3d75)|Pauzės meniu mygtukas "Home" turi išjungti pauzės meniu ir leisti tęsti žaidimą|![image](https://github.com/user-attachments/assets/5e33bd53-b54c-4e06-bfcb-86fd8a8cf485) Išjungiama pauzės meniu ir tęsiamas žaidimas
+![image](https://github.com/user-attachments/assets/b9f5f917-429e-4f98-99e1-d534b69c9d74)|Pauzės meniu mygtukas "Restart" turi išjungti pauzės meniu ir paleisti lygį iš naujo|![image](https://github.com/user-attachments/assets/828f9ec5-6f7f-44b5-84d9-b0df47c21591) Pauzės meniu išjungtas ir paleistas lygis iš naujo
+
+
+
+
+
  
 
 
